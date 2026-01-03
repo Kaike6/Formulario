@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0f172a;
+  margin: 0;
+}
+
+/* ===== CONTAINER PRINCIPAL ===== */
+.container {
+  display: flex;
+  flex-direction: column; /* mobile first */
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 0;
+}
+
+/* ===== BLOCOS ===== */
+.contato,
+.dados,
+.senha {
+  background-color: #1e293b;
+  width: 500px;
+  max-width: 95%;
+  min-height: 600px;
+  border-radius: 14px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+  margin-left: 34%;
+}
+
+.senha {
+  background-color: #172d43;
+}
+
+.contato h1 {
+  text-align: center;
+  color: white;
+}
+
+.dados h1 {
+  text-align: center;
+  color: white;
+}
+
+.senha h1 {
+  text-align: center;
+  color: white;
+}
+
+/* ===== LABELS ===== */
+.contato label {
+  display: block;
+  text-align: center;
+  color: white;
+  font-size: 20px;
+  margin-top: 50px;
+}
+
+.dados label {
+  display: block;
+  text-align: center;
+  color: white;
+  font-size: 20px;
+}
+
+.senha label {
+  display: block;
+  text-align: center;
+  color: white;
+  font-size: 20px;
+    margin-top: 20%;
+
+}
+
+/* ===== INPUTS ===== */
+.contato input{
+  display: block;
+  margin: 10px auto;
+  padding: 8px 40px;
+}
+
+.dados input{
+  display: block;
+  margin: 10px auto;
+  padding: 8px 40px;
+}
+
+
+.senha input {
+  display: block;
+  margin: 10px auto;
+  padding: 8px 40px;
+}
+
+
+.btnsenha{
+  margin-left: 40%;
+  background-color: #172d43;
+  font-size: 20px;
+  color: white;
+  text-decoration: none;
+}
+
+/* ===== BOTÕES DE CONFIRMAR ===== */
+.confirma1,
+.confirma2,
+.confirma3 {
+  display: flex;
+  margin: 30px auto;
+  padding: 10px 30px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.confirma3 {
+  background-color: #22c55e;
+  color: #052e16;
+}
+
+.confirma3:hover {
+  background-color: #16a34a;
+}
+.container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.botao1,
+.botao2,
+.botao3 {
+  background-color: red;
+  padding: 25px 50px;
+  border-radius: 10px;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+#bloco1 {
+  display: block;
+}
+
+#bloco2,
+#bloco3 {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .container {
+    flex-direction: row; /* lado a lado */
+    flex-wrap: wrap;
+  }
+}
+@media (min-width: 1024px) {
+  .container {
+    justify-content: center;
+  }
+}
